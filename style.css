@@ -1,0 +1,116 @@
+.parent {
+    width: 100%;
+    max-width: 1200px;
+    height: auto;
+    margin: 0 auto;
+    box-sizing: border-box;
+   
+}
+
+.allcards{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+    box-sizing: border-box;
+    padding: 20px;
+}
+.explor{
+    margin-left: 30px;  
+     margin-top: 70px; 
+}
+.explor p{
+    color: gray;
+}
+.explor span{
+    color:  rgb(75, 8, 75);
+}
+.card{
+    
+    width: 100%;
+    height: 372px;
+    border-radius: 17px;
+    box-shadow: 0 0 20px gray;
+    margin-top: 20px;
+     box-sizing: border-box;
+}
+.card h3{
+    padding-left: 20px;
+}
+.card p {
+    color: rgb(75, 8, 75);
+    padding-left: 20px;
+}
+.spanss{
+    padding-left: 20px;
+}
+ 
+#span{
+    padding-left: 20px;
+    
+}
+#h{
+    color: gray;
+}
+
+.img{
+   
+    border-radius: 17px;
+    width: 100%;
+       object-fit: contain;
+    display: block;
+}
+
+
+
+
+
+
+
+
+
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 600px) {
+
+    .allcards {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 15px 50px;
+        /* padding: 15px; */
+    }
+
+    .explor {
+        margin-left: 15px;
+        margin-top: 35px;
+    }
+
+    .card {
+        width: 100%;
+        height: auto;
+        min-height: 360px;
+    }
+
+    .img {
+        width: 100%;
+      height: auto;
+        object-fit: contain;
+        
+    }
+
+}
+
+
+
+
+/* tablet */
+
+
+@media (max-width: 1000px){
+  .card {
+        width: 100%;
+        height: auto;
+        min-height: 327px;
+    }
+}
